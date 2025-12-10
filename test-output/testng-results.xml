@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-25T14:54:37 IST" name="Default suite" finished-at="2025-11-25T14:55:16 IST" duration-ms="39404">
+    <groups>
+    </groups>
+    <test started-at="2025-11-25T14:54:37 IST" name="Default test" finished-at="2025-11-25T14:55:16 IST" duration-ms="39404">
+      <class name="basic_selenium.NewTestNG">
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:basic_selenium.NewTestNG@233795b6]" started-at="2025-11-25T14:54:37 IST" name="beforeMethod" finished-at="2025-11-25T14:54:42 IST" duration-ms="4894" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="fillForm()[pri:1, instance:basic_selenium.NewTestNG@233795b6]" started-at="2025-11-25T14:54:42 IST" name="fillForm" finished-at="2025-11-25T14:54:44 IST" duration-ms="2081" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fillForm -->
+        <test-method is-config="true" signature="captureOnFailure(org.testng.ITestResult)[pri:0, instance:basic_selenium.NewTestNG@233795b6]" started-at="2025-11-25T14:54:44 IST" name="captureOnFailure" finished-at="2025-11-25T14:54:44 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=fillForm status=SUCCESS method=NewTestNG.fillForm()[pri:1, instance:basic_selenium.NewTestNG@233795b6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureOnFailure -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:basic_selenium.NewTestNG@233795b6]" started-at="2025-11-25T14:54:44 IST" name="beforeMethod" finished-at="2025-11-25T14:54:47 IST" duration-ms="3316" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="SelectRadioButton()[pri:2, instance:basic_selenium.NewTestNG@233795b6]" started-at="2025-11-25T14:54:47 IST" name="SelectRadioButton" finished-at="2025-11-25T14:54:49 IST" duration-ms="1802" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SelectRadioButton -->
+        <test-method is-config="true" signature="captureOnFailure(org.testng.ITestResult)[pri:0, instance:basic_selenium.NewTestNG@233795b6]" started-at="2025-11-25T14:54:49 IST" name="captureOnFailure" finished-at="2025-11-25T14:54:49 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=SelectRadioButton status=SUCCESS method=NewTestNG.SelectRadioButton()[pri:2, instance:basic_selenium.NewTestNG@233795b6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureOnFailure -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:basic_selenium.NewTestNG@233795b6]" started-at="2025-11-25T14:54:49 IST" name="beforeMethod" finished-at="2025-11-25T14:54:52 IST" duration-ms="3035" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="checkboxButton()[pri:3, instance:basic_selenium.NewTestNG@233795b6]" started-at="2025-11-25T14:54:52 IST" name="checkboxButton" finished-at="2025-11-25T14:54:54 IST" duration-ms="1837" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkboxButton -->
+        <test-method is-config="true" signature="captureOnFailure(org.testng.ITestResult)[pri:0, instance:basic_selenium.NewTestNG@233795b6]" started-at="2025-11-25T14:54:54 IST" name="captureOnFailure" finished-at="2025-11-25T14:54:54 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=checkboxButton status=SUCCESS method=NewTestNG.checkboxButton()[pri:3, instance:basic_selenium.NewTestNG@233795b6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureOnFailure -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:basic_selenium.NewTestNG@233795b6]" started-at="2025-11-25T14:54:54 IST" name="beforeMethod" finished-at="2025-11-25T14:55:03 IST" duration-ms="9328" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="dropdown()[pri:4, instance:basic_selenium.NewTestNG@233795b6]" started-at="2025-11-25T14:55:03 IST" name="dropdown" finished-at="2025-11-25T14:55:04 IST" duration-ms="465" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dropdown -->
+        <test-method is-config="true" signature="captureOnFailure(org.testng.ITestResult)[pri:0, instance:basic_selenium.NewTestNG@233795b6]" started-at="2025-11-25T14:55:04 IST" name="captureOnFailure" finished-at="2025-11-25T14:55:04 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=dropdown status=SUCCESS method=NewTestNG.dropdown()[pri:4, instance:basic_selenium.NewTestNG@233795b6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureOnFailure -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:basic_selenium.NewTestNG@233795b6]" started-at="2025-11-25T14:55:04 IST" name="beforeMethod" finished-at="2025-11-25T14:55:16 IST" duration-ms="12018" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="date()[pri:5, instance:basic_selenium.NewTestNG@233795b6]" started-at="2025-11-25T14:55:16 IST" name="date" finished-at="2025-11-25T14:55:16 IST" duration-ms="516" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- date -->
+        <test-method is-config="true" signature="captureOnFailure(org.testng.ITestResult)[pri:0, instance:basic_selenium.NewTestNG@233795b6]" started-at="2025-11-25T14:55:16 IST" name="captureOnFailure" finished-at="2025-11-25T14:55:16 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=date status=SUCCESS method=NewTestNG.date()[pri:5, instance:basic_selenium.NewTestNG@233795b6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureOnFailure -->
+      </class> <!-- basic_selenium.NewTestNG -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
